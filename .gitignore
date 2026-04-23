@@ -1,0 +1,13 @@
+# Local credentials — never commit
+secrets.h
+**/secrets.h
+
+# Arduino build artifacts
+build/
+*.bin
+*.elf
+*.hex
+*.map
+
+# macOS
+.DS_Store
